@@ -242,12 +242,12 @@
                             <mat-icon aria-hidden="false">attach_file</mat-icon> Upload signed copy
                           </a>
                         }
-                        @if (POListData.approvalStatus=='PENDING' && poDelete) {
+                        <!-- @if (POListData.approvalStatus=='PENDING' && poDelete) {
                           <button mat-menu-item (click)="deletePo(POListData.entityId)"
                             >
                             <mat-icon aria-hidden="false" class="m-0">delete</mat-icon> Delete
                           </button>
-                        }
+                        } -->
 
                         @if (poEdit) {
                           <button mat-menu-item
@@ -304,6 +304,12 @@
                           >
                           <mat-icon aria-hidden="false">launch</mat-icon> Push PO
                         </button>
+                      }
+
+                      @if (POListData.approvalStatus=='PENDING' && poDelete) {
+                      <button mat-menu-item (click)="deletePo(POListData.entityId)">
+                        <mat-icon aria-hidden="false" class="m-0">delete</mat-icon> Delete
+                      </button>
                       }
                     </mat-menu>
 
