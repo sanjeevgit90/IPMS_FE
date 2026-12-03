@@ -342,6 +342,7 @@ export class PurchaseOrderComponent implements OnInit {
       this.result = !Object.values(filterSession).every(o => o === null || o === "");
     } else {
       this.result = false;
+      this.search();
     }
     //this.search();
     this.getAllProjects();
