@@ -56,7 +56,7 @@ export class PurchaseOrderComponent implements OnInit {
   matSelectDuration = this._global.matSelectDurationTime;
   filterlbl: string = "Filter";
 
-  FilterData = { "purchaseOrderNo": null, "accountName": null, "organisationId": null, "supplierName": null, "department": null, "approvalStatus": null };
+  FilterData = { "purchaseOrderNo": null, "accountName": null, "organisationId": null, "supplierName": null, "department": null, "approvalStatus": null, "poMadeFrom" : null };
   poDuplicate = { "entityId": null, "isAmendedFlag": "NO" };
   TaskData = { "poId": null, "poRcFlag": null, "remark": null, "workflowType": null };
 
