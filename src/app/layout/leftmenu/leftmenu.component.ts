@@ -48,7 +48,7 @@ export class LeftmenuComponent implements OnInit {
   @HostListener('window:resize')
   onResize(): void {
 
-    const mobile = window.innerWidth < 768;
+    const mobile = window.matchMedia('(max-width: 767px)').matches;
 
     if (mobile !== this.isMobile) {
 
@@ -73,7 +73,11 @@ export class LeftmenuComponent implements OnInit {
     }
 
   }
-
+public closeMenu(): void {
+  if (this.isMobile) {
+    this.isOpen = false;
+  }
+}
   // =====================================
   // SUBMENU ACCORDION
   // =====================================
@@ -168,7 +172,7 @@ export class LeftmenuComponent implements OnInit {
   ngOnInit(): void {
 
     // Initial screen detection
-    this.isMobile = window.innerWidth < 768;
+    this.isMobile = window.matchMedia('(max-width: 767px)').matches;
 
     // Desktop open / Mobile closed
     this.isOpen = !this.isMobile;
@@ -189,7 +193,6 @@ export class LeftmenuComponent implements OnInit {
       this.setActiveSubMenu();
 
     }
-
   }
 
   // =====================================

@@ -49,7 +49,7 @@
             <div class="menulist" [routerLinkActive]="['activemenu']">
 
               <a routerLink="/{{MenuDataList.urlpath}}"
-                 [routerLinkActive]="['activemenu']">
+                 [routerLinkActive]="['activemenu']" (click)="closeMenu()">
 
                 @if (MenuDataList.description != null) {
                   <mat-icon color="accent" class="menu-icon">
@@ -109,7 +109,7 @@
                   <a class="submenu-item"
                      [style.--i]="j"
                      routerLink="/{{childMenu.urlpath}}"
-                     [routerLinkActive]="['activemenu']">
+                     [routerLinkActive]="['activemenu']" (click)="closeMenu()">
 
                     {{childMenu.displayname}}
 
